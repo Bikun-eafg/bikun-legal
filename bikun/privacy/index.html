@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Privacy Policy — Bikun</title>
+<style>
+:root {
+  --bg: #0A0A0A;
+  --elev: #141414;
+  --ink: #F5F5F5;
+  --muted: #8A8A8A;
+  --accent: #FFFFFF;
+  --hairline: #2E2E2E;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.55;
+  font-size: 16px;
+}
+a { color: var(--accent); }
+header {
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--hairline);
+  background: var(--elev);
+}
+header a { text-decoration: none; margin-right: 16px; font-weight: 600; }
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 28px 20px 64px;
+}
+h1, h2, h3 { line-height: 1.25; }
+h1 { font-size: 1.75rem; }
+h2 { font-size: 1.25rem; margin-top: 2rem; border-top: 1px solid var(--hairline); padding-top: 1.25rem; }
+h3 { font-size: 1.05rem; color: var(--accent); }
+p, li { color: var(--muted); }
+strong { color: var(--ink); }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.95rem; }
+th, td { border: 1px solid var(--hairline); padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: var(--elev); color: var(--ink); }
+code { font-size: 0.9em; color: var(--ink); }
+hr { border: none; border-top: 1px solid var(--hairline); margin: 2rem 0; }
+.home-card {
+  display: block;
+  padding: 18px 16px;
+  margin: 12px 0;
+  background: var(--elev);
+  border: 1px solid var(--hairline);
+  border-radius: 12px;
+  text-decoration: none;
+  color: var(--ink);
+}
+.home-card span { display: block; color: var(--muted); font-size: 0.9rem; margin-top: 6px; }
+</style>
+</head>
+<body>
+<header>
+  <a href="../../index.html">Bikun Legal</a>
+  <a href="../terms/">Terms</a>
+  <a href="../privacy/">Privacy</a>
+  
+</header>
+<main>
+<h1>Privacy Policy — Bikun</h1>
+<p><strong>Last updated:</strong> August 25, 2026<br><strong>App name:</strong> Bikun<br><strong>Bundle ID:</strong> <code>com.bikun.eafg</code><br><strong>Contact:</strong> <a href="mailto:support@bikun.example">support@bikun.example</a> (placeholder — replace with your support email)</p>
+<p>This Privacy Policy explains how Bikun (“we”, “us”, or “the App”) handles information when you use the iOS application. Bikun is a <strong>local garage detail log and on-device bay feed</strong>. It does <strong>not</strong> operate a social network server for this build. Most content you create stays on your device.</p>
+<hr>
+<h2>1. Overview</h2>
+<p>Bikun helps you:</p>
+<ul>
+<li>Run timed detail sessions (Rinse → Wax → Finish)</li>
+<li>Keep a Car Shelf archive</li>
+<li>Post bay photos and notes to a <strong>local</strong> Garage Floor feed</li>
+<li>Track daily bay tasks, a care board, calendar marks, and an in-app Gloss balance</li>
+</ul>
+<p>We design Bikun so that <strong>profile, cars, sessions, posts, notes, board cards, streak data, Gloss balance, and media files</strong> are stored <strong>on your device</strong> (UserDefaults and the App sandbox Documents directory). We do not sell personal information.</p>
+<hr>
+<h2>2. Information stored on your device</h2>
+<p>Depending on how you use the App, Bikun may store locally:</p>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Account session</td>
+<td>Quick Login username/password strings, logged-in flag, onboarding completion</td>
+</tr>
+<tr>
+<td>Profile</td>
+<td>Display name, bio, Bay Title, default circle, optional avatar image file path</td>
+</tr>
+<tr>
+<td>Garage content</td>
+<td>Cars (specs + custom parameters + cover photo), detail sessions, captures, bay posts, bay notes</td>
+</tr>
+<tr>
+<td>Engagement</td>
+<td>Sparkle likes, blocked authors, hidden/reported content IDs, daily task progress, streak day</td>
+</tr>
+<tr>
+<td>Virtual currency</td>
+<td>Gloss balance; unlocked Bay Card Studio frame IDs; saved in-app card previews</td>
+</tr>
+<tr>
+<td>Permission flags</td>
+<td>Whether ATT → Push request sequence already ran on first Garage Floor open</td>
+</tr>
+<tr>
+<td>Media files</td>
+<td>Photos and audio recordings you capture or attach (JPEG / M4A in Documents)</td>
+</tr>
+</tbody></table>
+<p>Credentials for Quick Login are stored <strong>locally</strong> for re-entry after logout. They are <strong>not</strong> uploaded to our servers because this build has <strong>no backend account sync</strong>.</p>
+<hr>
+<h2>3. Permissions</h2>
+<p>Bikun requests system permissions only when related features are used, or as required on first Home (Garage Floor):</p>
+<table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>When</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Camera</strong></td>
+<td>Avatar, car cover, session capture, compose</td>
+<td>Capture car, wheel, and garage detail photos</td>
+</tr>
+<tr>
+<td><strong>Photo Library</strong></td>
+<td>Same flows via library picker</td>
+<td>Attach photos to cars, sessions, and posts</td>
+</tr>
+<tr>
+<td><strong>Microphone</strong></td>
+<td>Finish voice memo; compose recording</td>
+<td>Record detail notes and short video sound</td>
+</tr>
+<tr>
+<td><strong>App Tracking Transparency (ATT)</strong></td>
+<td>First time Garage Floor appears</td>
+<td>System dialog only — see §5</td>
+</tr>
+<tr>
+<td><strong>Push Notifications</strong></td>
+<td>Immediately after ATT returns on first Floor</td>
+<td>System authorization only — see §6</td>
+</tr>
+</tbody></table>
+<p>There is <strong>no</strong> in-app permission-management settings screen and <strong>no</strong> dedicated “Enable Notifications” button.</p>
+<hr>
+<h2>4. Facial data</h2>
+<p>This chapter explains Bikun’s treatment of facial data for App Store Guideline 2.1 / 5.1.1 review.</p>
+<h3>4.1 What we collect</h3>
+<p>Bikun <strong>does not</strong> create biometric faceprints, face templates, face geometry maps, or identity-matching models.</p>
+<p>You may optionally capture or select <strong>photos</strong> (avatar, car cover, session/compose media). Those images <strong>may depict a human face</strong> if a person appears in the frame. That is ordinary photograph content chosen by you — not a Face ID / biometric enrollment.</p>
+<h3>4.2 Planned use</h3>
+<p>Optional photos that may include a face are used <strong>only</strong> to:</p>
+<ul>
+<li>Show your avatar in profile / onboarding UI</li>
+<li>Display car covers and bay media in the local feed, session history, and related screens</li>
+<li>Let you review attachments before save (thumbnail, full-screen preview, delete)</li>
+</ul>
+<p>They are <strong>not</strong> used for identity verification, advertising profiles, or third-party face recognition.</p>
+<h3>4.3 Sharing and disclosure</h3>
+<p>Facial imagery in your photos is <strong>not</strong> shared with us over a Bikun server (none in this build), <strong>not</strong> sent to third-party AI APIs, and <strong>not</strong> sold. Content remains on your device unless <strong>you</strong> export or share it using iOS system tools outside Bikun’s product Share feature (Bikun’s Bay Card Studio saves previews <strong>in-app only</strong> and does not present a system Share sheet as a product feature).</p>
+<h3>4.4 Where stored and retention</h3>
+<p>Photos live in the App’s sandbox (Documents / UserDefaults path references) until you delete the media in-app, delete the related record, or use <strong>Delete Account</strong>, which wipes local app data and document files for Bikun on that device. Uninstalling the App also removes the sandbox.</p>
+<h3>4.5 Scope of this chapter</h3>
+<p><strong>This Section 4</strong> is the complete explanation of collection, use, disclosure, sharing, and retention of facial data for Bikun.</p>
+<hr>
+<h2>5. App Tracking Transparency</h2>
+<p>On the <strong>first</strong> appearance of Garage Floor (Home), Bikun presents Apple’s <strong>system</strong> App Tracking Transparency dialog. The usage string explains that tracking permission helps keep garage care tips relevant. Bikun does <strong>not</strong> show a custom pre-prompt before ATT. The App does not implement a separate analytics SDK beyond this platform permission flow in the current build.</p>
+<hr>
+<h2>6. Push notifications</h2>
+<p>Immediately <strong>after</strong> the ATT request completes on first Garage Floor open, Bikun calls <code>UNUserNotificationCenter.requestAuthorization</code> for alert, badge, and sound. There is <strong>no</strong> notification content handler / <code>UNUserNotificationCenterDelegate</code> implementation required for product features in this build, and <strong>no</strong> dedicated UI button to request notifications.</p>
+<hr>
+<h2>7. In-app purchases (Gloss)</h2>
+<p>Bikun offers consumable-style virtual currency <strong>Gloss</strong> via <strong>Apple StoreKit</strong>. Product identifiers follow <code>com.bikun.gloss1</code> through <code>com.bikun.gloss8</code> (eight tiers, sorted by price ascending in the store UI). Payment is processed by Apple. We do <strong>not</strong> collect or store your credit card number. Gloss amounts are credited locally after a verified StoreKit transaction. There is <strong>no</strong> Restore Purchases control in the App.</p>
+<p>Gloss may be spent in-app (for example, unlocking a Bay Card Studio frame). Insufficient balance shows an in-app message and optional navigation to Top Up.</p>
+<hr>
+<h2>8. Pseudo-social / local feed</h2>
+<p>Garage Floor posts, likes, and Bay Notes are <strong>stored on device</strong>. Seed demo posts ship with the App for illustration. Report and Block actions hide content <strong>locally</strong> on your device; they do not transmit reports to a remote moderation server in this build.</p>
+<hr>
+<h2>9. Third-party AI</h2>
+<p>Bikun <strong>does not</strong> send user prompts, photos, audio, or other personal content to third-party AI generation or analysis APIs.</p>
+<hr>
+<h2>10. Account controls</h2>
+<ul>
+<li><strong>Quick Login</strong> — creates or reuses local credentials and starts a session (no signup Gloss grant).</li>
+<li><strong>Logout</strong> — clears the session flag; credentials may remain on device for later Quick Login.</li>
+<li><strong>Delete Account</strong> — after confirmation, wipes local credentials, Gloss, cars, sessions, posts, notes, board data, streak/flags, unlocked frames, studio cards, and document media for the App on that device, then returns you to Login.</li>
+</ul>
+<hr>
+<h2>11. Children’s privacy</h2>
+<p>Bikun is not directed to children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided data in the App, use Delete Account / uninstall and contact the support address above.</p>
+<hr>
+<h2>12. Data sale</h2>
+<p>We do <strong>not</strong> sell your personal information.</p>
+<hr>
+<h2>13. Changes</h2>
+<p>We may update this Privacy Policy. The “Last updated” date will change when we do. Continued use after an update means you accept the revised Policy where permitted by law.</p>
+<hr>
+<h2>14. Contact</h2>
+<p>Questions about privacy: <strong><a href="mailto:support@bikun.example">support@bikun.example</a></strong> (placeholder).</p>
+<p>Related: <a href="../terms/">Terms of Service</a></p>
+
+</main>
+</body>
+</html>
