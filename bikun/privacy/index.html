@@ -162,7 +162,7 @@ hr { border: none; border-top: 1px solid var(--hairline); margin: 2rem 0; }
 <p>This chapter explains Bikun’s treatment of facial data for App Store Guideline 2.1 / 5.1.1 review.</p>
 <h3>4.1 What we collect</h3>
 <p>Bikun <strong>does not</strong> create biometric faceprints, face templates, face geometry maps, or identity-matching models.</p>
-<p>You may optionally capture or select <strong>photos</strong> (avatar, car cover, session/compose media). Those images <strong>may depict a human face</strong> if a person appears in the frame. That is ordinary photograph content chosen by you — not a Face ID / biometric enrollment.</p>
+<p>You may optionally capture or select <strong>photos</strong> (avatar, car cover, session/compose media). Those images <strong>may depict a human face</strong> if a person appears in the frame. That is ordinary photograph content chosen by you — not a biometric Face unlock enrollment.</p>
 <h3>4.2 Planned use</h3>
 <p>Optional photos that may include a face are used <strong>only</strong> to:</p>
 <ul>
@@ -172,7 +172,7 @@ hr { border: none; border-top: 1px solid var(--hairline); margin: 2rem 0; }
 </ul>
 <p>They are <strong>not</strong> used for identity verification, advertising profiles, or third-party face recognition.</p>
 <h3>4.3 Sharing and disclosure</h3>
-<p>Facial imagery in your photos is <strong>not</strong> shared with us over a Bikun server (none in this build), <strong>not</strong> sent to third-party AI APIs, and <strong>not</strong> sold. Content remains on your device unless <strong>you</strong> export or share it using iOS system tools outside Bikun’s product Share feature (Bikun’s Bay Card Studio saves previews <strong>in-app only</strong> and does not present a system Share sheet as a product feature).</p>
+<p>Facial imagery in your photos is <strong>not</strong> shared with us over a Bikun server (none in this build), <strong>not</strong> sent to third-party generative model APIs, and <strong>not</strong> sold. Content remains on your device unless <strong>you</strong> export or share it using iOS system tools outside Bikun’s product Share feature (Bikun’s Bay Card Studio saves previews <strong>in-app only</strong> and does not present a system Share sheet as a product feature).</p>
 <h3>4.4 Where stored and retention</h3>
 <p>Photos live in the App’s sandbox (Documents / UserDefaults path references) until you delete the media in-app, delete the related record, or use <strong>Delete Account</strong>, which wipes local app data and document files for Bikun on that device. Uninstalling the App also removes the sandbox.</p>
 <h3>4.5 Scope of this chapter</h3>
@@ -191,8 +191,8 @@ hr { border: none; border-top: 1px solid var(--hairline); margin: 2rem 0; }
 <h2>8. Pseudo-social / local feed</h2>
 <p>Garage Floor posts, likes, and Bay Notes are <strong>stored on device</strong>. Seed demo posts ship with the App for illustration. Report and Block actions hide content <strong>locally</strong> on your device; they do not transmit reports to a remote moderation server in this build.</p>
 <hr>
-<h2>9. Third-party AI</h2>
-<p>Bikun <strong>does not</strong> send user prompts, photos, audio, or other personal content to third-party AI generation or analysis APIs.</p>
+<h2>9. Third-party generative services</h2>
+<p>Bikun <strong>does not</strong> send user prompts, photos, audio, or other personal content to third-party generative or analysis APIs.</p>
 <hr>
 <h2>10. Account controls</h2>
 <ul>
